@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Fond transparent (rectangle supprimé) -->
+  <path d="M20 120 L40 80 L80 80 L100 120 L160 120 L170 100 L180 100 L180 140 L20 140 Z" fill="#000" opacity="0.95"/>
+  <circle cx="60" cy="135" r="10" fill="#000"/>
+  <circle cx="140" cy="135" r="10" fill="#000"/>
+  <text x="100" y="48" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700" fill="#000" text-anchor="middle">VTC</text>
+  <text x="100" y="74" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#000" text-anchor="middle">Driver</text>
+</svg>
